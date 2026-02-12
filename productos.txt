@@ -1,0 +1,3 @@
+1001;Cinta de Seguridad;15.0;20
+1002;GPS Satelital;500.0;15
+1003;Circulina;80.0;5
