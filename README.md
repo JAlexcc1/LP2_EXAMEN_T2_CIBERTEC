@@ -1,2 +1,4 @@
-# LP2_T2
-Resolucion del examen 2 del LP2_CIBERTEC
+Pregunta 3 Examen T2
+LP2
+===
+
